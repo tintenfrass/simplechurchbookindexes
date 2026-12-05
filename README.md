@@ -25,7 +25,7 @@ Der Quellcode zur Online-Suche ist vollständig einsehbar im Ordner docs. (Open 
 #### Ortslise und Statistiken
 Auflistung der bisher erfassten Orte
 
-https://github.com/tintenfrass/simplechurchbookindexes/tree/main/stats.go
+https://github.com/tintenfrass/simplechurchbookindexes/tree/main/stats.txt
 
 #### Die Roh-Daten
 Alle bisher erfassten Daten befinden sich im Ordner "sachsen"
