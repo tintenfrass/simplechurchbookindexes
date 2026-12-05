@@ -96,7 +96,7 @@ func (h *searchComp) Render() app.UI {
 						app.Div().Title("Ergebnisse werden mit Soundex umgewandelt und diese dann mit Damerau-Levenshtein berechnet.").Body(
 							app.Input().Type("radio").Checked(false).OnChange(func(ctx app.Context, e app.Event) { h.algo = search.SoundexDamerauLevenshtein }).Name("algo"),
 							app.Text("Soundex + Damerau-Levenshtein"),
-							app.Text(" ----> Phonetsche Ähnlichkeitssuche, mehr Treffer, etwas langsamer"),
+							app.Text(" ----> Phonetische Ähnlichkeitssuche, mehr Treffer, etwas langsamer"),
 						),
 						app.Div().Title("Der einzige Algorithmus ohne Ähnlichkeitssuche sondern klassisch nach einer festen Buchstabenkombination.").Body(
 							app.Input().Type("radio").Checked(false).OnChange(func(ctx app.Context, e app.Event) { h.algo = search.Exact }).Name("algo"),
@@ -180,14 +180,8 @@ func (h *searchComp) Render() app.UI {
 		app.A().Href("https://github.com/tintenfrass/simplechurchbookindexes").Text("https://github.com/tintenfrass/simplechurchbookindexes"),
 		app.Br(),
 		app.Br(),
-		app.H3().Body().Text(" v1.13 (August 2026) latest updates:"),
-		app.Label().Text("Trauungen aus dem Gebiet Torgau/Eilenburg hinzugefügt"),
-		app.Br(),
-		app.Label().Text("Meta-Suchen über alle Daten hinzugefügt"),
-		app.Br(),
-		app.Label().Text("Suchalgorithmen überarbeitet und beschleunigt"),
-		app.Br(),
-		app.Label().Text("Eingabefelder für Vor- und Nachnamen getrennt"),
+		app.H3().Body().Text(" v1.13 (Dezember 2026) latest updates:"),
+		app.Label().Text("Trauungen aus dem Gebiet Delitzsch hinzugefügt"),
 		app.Br(),
 		app.Label().Text("kleine Fehlerkorrekturen"),
 	).Attr("style", "font-family:verdana,sans-serif;font-size:8pt")

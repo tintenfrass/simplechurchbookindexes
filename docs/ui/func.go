@@ -33,6 +33,8 @@ func replace(input string) (output string) {
 	output = strings.Replace(output, "Garnisonsgemeinde", "Garnison", 1)
 	output = strings.Replace(output, "Schmerzhafte ", "Schm.", 1)
 	output = strings.Replace(output, " bei Neiden", "", 1)
+	output = strings.Replace(output, "Unbefleckte Empfängnis", "Un. Em.", 1)
+	output = strings.Replace(output, "Franziskus Xaver", "Fr. Xaver", 1)
 	return
 }
 

@@ -15,7 +15,7 @@ var tabConfig = []struct {
 }{
 	{Short: "Sachsen", Title: "Suche über ganze Kirchenkreise"},
 	{Short: "Auerbach", Title: "Auerbach"},
-	{Short: "̶D̶̶e̶̶l̶̶i̶̶t̶̶z̶̶s̶̶c̶̶h̶ Eilenburg", Title: "Delitzsch fehlt noch..."},
+	{Short: "Delitzsch", Title: "Delitzsch"},
 	{Short: "Torgau", Title: "Torgau"},
 	{Short: "Dresden Meißen Freiberg Dippoldiswalde", Title: "Dresden Meißen Freiberg Dippoldiswalde"},
 	{Short: "Bautzen", Title: "Bautzen (Stadt)"},

@@ -4,19 +4,19 @@
     <meta charset="UTF-8">
     <meta name="author">
     <meta name="description" content="Onlinesuche zum Trauindex">
-    <meta name="theme-color" content="#2d2c2c">
+    <meta content="#2d2c2c" name="theme-color">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="mobile-web-app-capable" content="yes">
-    <meta property="og:url" content="https:///simplechurchbookindexes">
+    <meta content="https:///simplechurchbookindexes" property="og:url">
     <meta content="Trauindex Sachsen" property="og:title">
     <meta property="og:description" content="Onlinesuche zum Trauindex">
-    <meta content="website" property="og:type">
+    <meta property="og:type" content="website">
     <meta property="og:image" content="https://">
     <title>Trauindex Sachsen</title>
-    <link href="https://raw.githubusercontent.com/maxence-charriere/go-app/master/docs/web/icon.svg" rel="icon">
+    <link rel="icon" href="https://raw.githubusercontent.com/maxence-charriere/go-app/master/docs/web/icon.svg">
     <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/maxence-charriere/go-app/master/docs/web/icon.png">
     <link rel="manifest" href="/simplechurchbookindexes/manifest.webmanifest">
-    <link href="/simplechurchbookindexes/app.css" type="text/css" rel="stylesheet">
+    <link rel="stylesheet" href="/simplechurchbookindexes/app.css" type="text/css">
     <script defer src="/simplechurchbookindexes/wasm_exec.js"></script>
     <script defer src="/simplechurchbookindexes/app.js"></script>
     <!-- Google tag (gtag.js) -->
@@ -38,11 +38,11 @@
               <h2>Onlinesuche im Trauindex Sachsen</h2>
               <br>
               <label>Jahr Min </label>
-              <input min="1541" max="1875" value="0" style="width: 600px" type="range">
+              <input value="0" style="width: 600px" type="range" min="1541" max="1875">
               <label>0</label>
               <br>
               <label>Jahr Max </label>
-              <input style="width: 600px" type="range" min="1541" max="1875" value="0">
+              <input min="1541" max="1875" value="0" style="width: 600px" type="range">
               <label>0</label>
               <br>
               <br>
@@ -61,7 +61,7 @@
               <div title="Ergebnisse werden mit Soundex umgewandelt und diese dann mit Damerau-Levenshtein berechnet.">
                 <input type="radio" checked="false" name="algo">
                 Soundex + Damerau-Levenshtein
-                 ----&gt; Phonetsche Ähnlichkeitssuche, mehr Treffer, etwas langsamer
+                 ----&gt; Phonetische Ähnlichkeitssuche, mehr Treffer, etwas langsamer
               </div>
               <div title="Der einzige Algorithmus ohne Ähnlichkeitssuche sondern klassisch nach einer festen Buchstabenkombination.">
                 <input type="radio" checked="false" name="algo">
@@ -80,7 +80,7 @@
           <button disabled="false" title="Auerbach">Auerbach</button>
         </td>
         <td>
-          <button title="Delitzsch fehlt noch..." disabled="false">̶D̶̶e̶̶l̶̶i̶̶t̶̶z̶̶s̶̶c̶̶h̶ Eilenburg</button>
+          <button disabled="false" title="Delitzsch">Delitzsch</button>
         </td>
         <td>
           <button title="Torgau" disabled="false">Torgau</button>
@@ -122,7 +122,7 @@
               <td>
                 <div>
                   <div style="float:left">
-                    <img style="display:flex;margin-top:1px" title="mehrfach Klicken um dieses Suchgebiet zu vergrößern" src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/plus.jpg">
+                    <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/plus.jpg" style="display:flex;margin-top:1px" title="mehrfach Klicken um dieses Suchgebiet zu vergrößern">
                     <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/minus.jpg" style="display:flex;margin-top:0px" title="mehrfach Klicken um dieses Suchgebiet zu verkleiner">
                   </div>
                   <input type="checkbox" checked="false" style="float:left;">
@@ -174,7 +174,7 @@
               <td>
                 <div>
                   <div style="float:left">
-                    <img title="mehrfach Klicken um dieses Suchgebiet zu vergrößern" src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/plus.jpg" style="display:flex;margin-top:1px">
+                    <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/plus.jpg" style="display:flex;margin-top:1px" title="mehrfach Klicken um dieses Suchgebiet zu vergrößern">
                     <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/minus.jpg" style="display:flex;margin-top:0px" title="mehrfach Klicken um dieses Suchgebiet zu verkleiner">
                   </div>
                   <input type="checkbox" checked="false" style="float:left;">
@@ -191,7 +191,7 @@
                     <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/plus.jpg" style="display:flex;margin-top:1px" title="mehrfach Klicken um dieses Suchgebiet zu vergrößern">
                     <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/minus.jpg" style="display:flex;margin-top:0px" title="mehrfach Klicken um dieses Suchgebiet zu verkleiner">
                   </div>
-                  <input style="float:left;" type="checkbox" checked="false">
+                  <input type="checkbox" checked="false" style="float:left;">
                   <div style="float:left">
                     <label>Dresden</label>
                     <br>
@@ -226,7 +226,7 @@
                 <div>
                   <div style="float:left">
                     <img style="display:flex;margin-top:1px" title="mehrfach Klicken um dieses Suchgebiet zu vergrößern" src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/plus.jpg">
-                    <img style="display:flex;margin-top:0px" title="mehrfach Klicken um dieses Suchgebiet zu verkleiner" src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/minus.jpg">
+                    <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/minus.jpg" style="display:flex;margin-top:0px" title="mehrfach Klicken um dieses Suchgebiet zu verkleiner">
                   </div>
                   <input type="checkbox" checked="false" style="float:left;">
                   <div style="float:left">
@@ -240,7 +240,7 @@
                 <div>
                   <div style="float:left">
                     <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/plus.jpg" style="display:flex;margin-top:1px" title="mehrfach Klicken um dieses Suchgebiet zu vergrößern">
-                    <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/minus.jpg" style="display:flex;margin-top:0px" title="mehrfach Klicken um dieses Suchgebiet zu verkleiner">
+                    <img title="mehrfach Klicken um dieses Suchgebiet zu verkleiner" src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/minus.jpg" style="display:flex;margin-top:0px">
                   </div>
                   <input type="checkbox" checked="false" style="float:left;">
                   <div style="float:left">
@@ -273,7 +273,7 @@
                 <div>
                   <div style="float:left">
                     <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/plus.jpg" style="display:flex;margin-top:1px" title="mehrfach Klicken um dieses Suchgebiet zu vergrößern">
-                    <img src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/minus.jpg" style="display:flex;margin-top:0px" title="mehrfach Klicken um dieses Suchgebiet zu verkleiner">
+                    <img title="mehrfach Klicken um dieses Suchgebiet zu verkleiner" src="https://raw.githubusercontent.com/tintenfrass/simplechurchbookindexes/main/docs/minus.jpg" style="display:flex;margin-top:0px">
                   </div>
                   <input type="checkbox" checked="false" style="float:left;">
                   <div style="float:left">
@@ -1771,8 +1771,8 @@
         </table>
       </div>
       <p>
-        <input autofocus style="width: 200px" type="text" placeholder="Vorname">
-        <input placeholder="Nachname" autofocus="false" style="width: 150px" type="text">
+        <input type="text" placeholder="Vorname" autofocus style="width: 200px">
+        <input type="text" placeholder="Nachname" autofocus="false" style="width: 150px">
          
         <button style="width: 100px">Search</button>
          
@@ -1844,14 +1844,8 @@
       <a href="https://github.com/tintenfrass/simplechurchbookindexes">https://github.com/tintenfrass/simplechurchbookindexes</a>
       <br>
       <br>
-      <h3> v1.13 (August 2026) latest updates:</h3>
-      <label>Trauungen aus dem Gebiet Torgau/Eilenburg hinzugefügt</label>
-      <br>
-      <label>Meta-Suchen über alle Daten hinzugefügt</label>
-      <br>
-      <label>Suchalgorithmen überarbeitet und beschleunigt</label>
-      <br>
-      <label>Eingabefelder für Vor- und Nachnamen getrennt</label>
+      <h3> v1.13 (Dezember 2026) latest updates:</h3>
+      <label>Trauungen aus dem Gebiet Delitzsch hinzugefügt</label>
       <br>
       <label>kleine Fehlerkorrekturen</label>
     </div>
