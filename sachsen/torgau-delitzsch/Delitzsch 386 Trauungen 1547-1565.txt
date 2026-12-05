@@ -918,7 +918,7 @@ Hans Schelenberg
 ----------------
 ----------------
 Burchard Pforth
-3m  Arnt
+Mattheus Arnt
 Benedikt Thönder
 Peter Frantz
 ----------------
@@ -1054,7 +1054,7 @@ Nicol Weber
 ----------------
 ----------------
 Georg Hartmann
-Claus Nö0elitzsch
+Claus Nößelitzsch
 Martin Grimer?
 ----------------
 Franz Heinrich
