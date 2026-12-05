@@ -22,6 +22,11 @@ Dieses Projekt ist gedacht für:
 Dieses Projekt ist lokal begrenzt ausgerichtet, kann aber als Vorlage für ähnliche Projekte in anderen Gebieten genutzt werden. Das betriftt sowohl die Datenerfassung als auch die Online-Suche.
 Der Quellcode zur Online-Suche ist vollständig einsehbar im Ordner docs. (Open Source)
 
+#### Ortslise und Statistiken
+Auflistung der bisher erfassten Orte
+
+https://github.com/tintenfrass/simplechurchbookindexes/tree/main/stats.go
+
 #### Die Roh-Daten
 Alle bisher erfassten Daten befinden sich im Ordner "sachsen"
 
