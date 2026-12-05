@@ -1,12 +1,12 @@
 // -----------------------------------------------------------------------------
 // PWA
 // -----------------------------------------------------------------------------
-const cacheName = "app-" + "4382ecedc2c5ecefe1131db665c89b0d0566ecf2";
+const cacheName = "app-" + "bce218416d4a4f268f9b131bd31ab8b1e7203175";
 const resourcesToCache = ["https://raw.githubusercontent.com/maxence-charriere/go-app/master/docs/web/icon.png","/simplechurchbookindexes/web/app.wasm","/simplechurchbookindexes/wasm_exec.js","/simplechurchbookindexes/manifest.webmanifest","/simplechurchbookindexes/app.js","/simplechurchbookindexes/app.css","/simplechurchbookindexes"];
 
 self.addEventListener("install", async (event) => {
   try {
-    console.log("installing app worker 4382ecedc2c5ecefe1131db665c89b0d0566ecf2");
+    console.log("installing app worker bce218416d4a4f268f9b131bd31ab8b1e7203175");
     await installWorker();
     await self.skipWaiting();
   } catch (error) {
@@ -23,7 +23,7 @@ self.addEventListener("activate", async (event) => {
   try {
     await deletePreviousCaches(); // Await cache cleanup
     await self.clients.claim(); // Ensure the service worker takes control of the clients
-    console.log("app worker 4382ecedc2c5ecefe1131db665c89b0d0566ecf2 is activated");
+    console.log("app worker bce218416d4a4f268f9b131bd31ab8b1e7203175 is activated");
   } catch (error) {
     console.error("error during activation:", error);
   }

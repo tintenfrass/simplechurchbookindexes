@@ -6,7 +6,7 @@ import (
 
 const (
 	tabs       = 6
-	defaultTab = 4
+	defaultTab = 0
 )
 
 var tabConfig = []struct {
