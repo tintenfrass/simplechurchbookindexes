@@ -8,7 +8,7 @@ https://github.com/tintenfrass/simplechurchbookindexes
 
 
 
----------------- x16
+---------------- x17
 1855
 Friedrich Hermann Löbner
 Theodor Carl Hermann Egert
@@ -280,6 +280,7 @@ Heinrich Traugott Jahn
 August Wilhelm Hoyer
 Johann Ferdinand Tesch
 Karl Traugott Götze
+----------------
 Friedrich Eduard Simang
 Gustav Valentin Schmidt
 Johann Friedrich Philipp
@@ -626,7 +627,7 @@ Karl Friedrich Heymer
 Franz Georg Krüger
 Johann Friedrich Wilhelm August Rudloff
 Friedrich August Allien
-Karl Julius Benoni? Hanisch
+Karl Julius Benoni Hanisch
 ----------------
 Karl Gustav Günther
 Heinrich August Wolf

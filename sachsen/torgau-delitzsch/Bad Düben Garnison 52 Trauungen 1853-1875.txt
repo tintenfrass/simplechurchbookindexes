@@ -8,7 +8,7 @@ https://github.com/tintenfrass/simplechurchbookindexes
 
 
 
----------------- x58
+---------------- x70
 1853
 Joachim Thalmann
 Friedrich Wilhelm Victor Kittmann
@@ -103,6 +103,7 @@ Johann Carl Gotthelf Scherlich
 Julius Wilhelm Schlegel
 Heinrich Carl Schulze
 Albert Julius Vehse
+----------------
 ----------------
 1865
 Valentin Winter
